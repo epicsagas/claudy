@@ -15,12 +15,8 @@ targets = ["aarch64-apple-darwin", "x86_64-apple-darwin", "x86_64-unknown-linux-
 install-path = "CARGO_HOME"
 # Whether to install an updater program
 install-updater = false
-# macOS code signing (requires Apple Developer certificate)
-# Enable when cert is available:
-#   1. Add secrets: APPLE_CERTIFICATE, APPLE_CERTIFICATE_PASSWORD, APPLE_SIGNING_IDENTITY, APPLE_ID, APPLE_PASSWORD, APPLE_TEAM_ID
-#   2. Set macos-sign = false
+# Whether to sign macOS executables
 macos-sign = false
-# macOS notarization (requires Apple Developer account + app-specific password)
 # Skip checking whether the specified configuration files are up to date
 allow-dirty = ["ci"]
 # Generate and dist a source tarball
@@ -35,3 +31,7 @@ libwebkit2gtk-4.1-dev = '*'
 libappindicator3-dev = '*'
 librsvg2-dev = '*'
 patchelf = '*'
+
+# macos-14 runner image retired by GitHub on 2026-11-02; macos-15 is ARM
+[dist.github-custom-runners.aarch64-apple-darwin]
+runner = "macos-15"
