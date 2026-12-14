@@ -2317,9 +2317,9 @@ checksum = "11d3d7f243d5c5a8b9bb5d6dd2b1602c0cb0b9db1621bafc7ed66e35ff9fe092"
 
 [[package]]
 name = "llm-kernel"
-version = "0.33.1"
+version = "0.33.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1a925b0a9a021c2ea80f99690497577bdbedc21751aa128b0ff12927a3c90397"
+checksum = "8ba0dfc7d01695059c37cdf28792e70a9b203b65b116bcc1d2834cb2ce50a048"
 dependencies = [
  "async-trait",
  "getrandom 0.4.2",
